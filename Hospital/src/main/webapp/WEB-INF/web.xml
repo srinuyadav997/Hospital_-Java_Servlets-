@@ -1,0 +1,67 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>Login</servlet-name>
+  	<display-name>Login</display-name>
+  	<description></description>
+  	<servlet-class>login.Login</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Logout</servlet-name>
+  	<display-name>Logout</display-name>
+  	<description></description>
+  	<servlet-class>com.jsp.login.Logout</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Logouthospital</servlet-name>
+  	<display-name>Logouthospital</display-name>
+  	<description></description>
+  	<servlet-class>login.Logouthospital</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Logouth</servlet-name>
+  	<display-name>Logouth</display-name>
+  	<description></description>
+  	<servlet-class>login.Logouthospital</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Loginoptions</servlet-name>
+  	<display-name>Loginoptions</display-name>
+  	<description></description>
+  	<servlet-class>com.jsp.demo.Loginoptions</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>DisplayHospital</servlet-name>
+  	<display-name>DisplayHospital</display-name>
+  	<description></description>
+  	<servlet-class>controller.DisplayHospital</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>Login</servlet-name>
+  	<url-pattern>/Login</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Logout</servlet-name>
+  	<url-pattern>/Logout</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Logouthospital</servlet-name>
+  	<url-pattern>/Logouthospital</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Logouth</servlet-name>
+  	<url-pattern>/Logouth</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Loginoptions</servlet-name>
+  	<url-pattern>/Loginoptions</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>DisplayHospital</servlet-name>
+  	<url-pattern>/DisplayHospital</url-pattern>
+  </servlet-mapping>
+</web-app>
